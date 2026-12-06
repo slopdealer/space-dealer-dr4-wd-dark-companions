@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data bundle or audit in your research, please cite it as below."
+title: "Complete Day-4 Gaia DR4 All-Sky White-Dwarf Orbital Census (685 Stars), Flat m1 = 0.65 M_sun Audit, CatWISE2020 Darkness Veto, New WD + Neutron Star Candidates, and Edge-On Gravitational Self-Lensing Ephemerides (AS-020)"
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-wd-dark-companions"
+url: "https://slopdealer.com/research/papers/as-020/"

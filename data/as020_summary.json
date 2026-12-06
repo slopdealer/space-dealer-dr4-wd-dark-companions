@@ -1,0 +1,59 @@
+{
+  "study_id": "AS-020",
+  "date_utc": "2026-12-07",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "census": {
+    "unique_dr4_wd_nss_stars": 685,
+    "total_dr4_wd_nss_solutions": 920,
+    "expansion_factor_over_dr3_nelemans38": 18.03,
+    "n_orbital": 463,
+    "n_orbital_alternative": 450,
+    "n_eclipsing": 5,
+    "n_poorly_constrained": 2
+  },
+  "traps_audited": {
+    "nss_masses_rows_for_685_wds": 602,
+    "nss_masses_flat_m1_065_count": 602,
+    "nss_masses_flat_m1_065_pct": 100.0,
+    "nss_masses_m2_populated_count": 0,
+    "p_lt_30d_orbital_pct": 5.18,
+    "p_lt_30d_alt_pct": 28.22,
+    "p_lt_30d_fisher_or": 7.19,
+    "p_lt_30d_fisher_p": 5.465e-22,
+    "p_lt_30d_m2_ge_080_total": 25,
+    "p_lt_30d_m2_ge_080_alt_count": 24,
+    "p_lt_30d_m2_ge_080_alt_pct": 96.0,
+    "top30_clean_dark_orbital": 22,
+    "top30_vetoed_crowded_or_red_ir": 3,
+    "top30_orbital_alternative_excluded": 5,
+    "clean22_brand_new_in_dr4": 17
+  },
+  "nelemans2026_dr3_vs_dr4": {
+    "dr3_total": 38,
+    "dr4_recovered": 37,
+    "dr4_dropped": 1,
+    "dropped_id": "4698424845771339520",
+    "wd2909_sig_dr3": 20.59,
+    "wd2909_sig_dr4": 180.04,
+    "wd2909_m2_phot": 1.525,
+    "wd2909_p_gt_140": 0.969
+  },
+  "period_eccentricity": {
+    "clean_orb_n": 272,
+    "massive_n": 13,
+    "massive_med_e": 0.099,
+    "massive_e_ge_025_pct": 30.8,
+    "normal_n": 104,
+    "normal_med_e": 0.111,
+    "normal_e_ge_025_pct": 17.3,
+    "mw_p": 0.7385
+  },
+  "self_lensing": {
+    "clean_edge_on_count": 7,
+    "within_1sigma_of_90_count": 4,
+    "ref_epoch_jd": 2457936.875,
+    "dmag_peak_min": 1.9,
+    "dmag_peak_max": 2.64
+  }
+}

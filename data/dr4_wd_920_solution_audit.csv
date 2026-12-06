@@ -1,0 +1,5 @@
+solution_type,n_rows,median_period_d,n_p_lt_30d,pct_p_lt_30d,n_p_lt_30d_m2_ge_080,n_m2_ge_100
+Orbital,463,558.62,24,5.18,1,26
+OrbitalAlternative,450,153.64,127,28.22,24,21
+EclipsingBinary,5,0.55,5,100.0,0,0
+OrbitalPoorlyConstrained,2,2039.61,0,0.0,0,0
