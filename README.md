@@ -5,6 +5,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-020/  
 **Programme:** https://slopdealer.com/research/programs/astronomy/
 
+> **Correction notice (9 December 2026).** Prior designations are credited for 22 catalogued objects; 8 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Summary of Verified Findings
 
 This open-data reproducibility bundle contains the complete zero-truncation Day-4 Gaia DR4 all-sky census of **685 unique white dwarfs (920 orbital solutions)** in `gaiadr4.nss_two_body_orbit` (an **18.0x** expansion over the 38 Gaia DR3 white-dwarf orbits analyzed by Nelemans et al. on November 27, 2026, `arXiv:2611.36976`), audited against `gaiadr4.nss_masses`, Montreal/Bedard et al. (2020) photometric DA cooling-track masses `M1_WD(M_G, BP-RP)`, ESA `10"` crowding, IRSA `CatWISE2020` mid-IR photometry (`W1` down to `18.7 mag`), 10,000-draw Monte Carlo mass propagation, and exact gravitational self-lensing geometry anchored to Gaia DR4's official `t_0 = J2017.5` (`BJD_TCB = 2457936.875`) reference epoch (Arenou et al. 2026, `arXiv:2612.04623`).
@@ -24,3 +26,43 @@ python verify_dr4_wd_dark_companions_bundle.py
 ```
 
 Expected output: `SUMMARY: 16/16 CHECKS PASSED`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 22 objects with a specific SIMBAD type or at least five references: **22** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. 8 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `4453059858143432960` | Dark-WD DR4 432960 | GALEX J161239.1+091548 | white dwarf | 13 | Status unchanged. |
+| `332248057157474176` | Dark-WD DR4 474176 | Gaia DR3 332248057157474176 | white dwarf | 5 | Status unchanged. |
+| `3893966162580541184` | Dark-WD DR4 541184 | SDSS J121755.00+040321.4 | white dwarf | 5 | Status unchanged. |
+| `3985781052856829440` | WD+NS DR4 829440 (Promoted) | SDSS J103912.92+173913.4 | white dwarf | 5 | Status unchanged. |
+| `5390582185849093248` | Dark-WD DR4 093248 | GALEX J110134.7-401502 | white dwarf | 4 | Status unchanged. |
+| `4590223899350200064` | Dark-WD DR4 200064 | GALEX J181519.5+302305 | white dwarf | 4 | Status unchanged. |
+| `3539865659716746240` | Dark-WD DR4 746240 | GALEX J113841.8-241423 | white dwarf | 4 | Status unchanged. |
+| `1099393086678887680` | Dark-WD DR4 887680 | GALEX J065911.5+623902 | white dwarf | 4 | Status unchanged. |
+| `6421088124566374912` | Dark-WD DR4 374912 | GALEX J185807.8-701322 | white dwarf | 3 | Status unchanged. |
+| `4967649197068254080` | Gaia BH21 (WD + 10.3 M_sun BH) | GALEX J020835.5-372232 | white dwarf | 3 | Status unchanged. |
+| `2882030708973014016` | WD+NS DR4 014016 | Gaia DR3 2882030708973014016 | white dwarf | 3 | Status unchanged. |
+| `2909342818326298112` | WD+NS DR4 298112 (Promoted) | GALEX J060042.6-293040 | white dwarf candidate | 3 | Status unchanged. |
+| `2514890646742095872` | Dark-WD DR4 095872 | Gaia DR3 2514890646742095872 | white dwarf candidate | 2 | Status unchanged. |
+| `2115875643640110208` | Dark-WD DR4 110208 | GALEX J180355.6+444511 | white dwarf candidate | 2 | Status unchanged. |
+| `6432302833928230912` | Dark-WD DR4 230912 | Gaia DR3 6432302833928230912 | white dwarf candidate | 2 | Status unchanged. |
+| `5577591658986234880` | Dark-WD DR4 234880 | Gaia DR3 5577591658986234880 | white dwarf candidate | 2 | Status unchanged. |
+| `2771962413847257728` | Dark-WD DR4 257728 | Gaia DR3 2771962413847257728 | white dwarf candidate | 2 | Status unchanged. |
+| `5318560124080300544` | Dark-WD DR4 300544 | Gaia DR3 5318560124080300544 | white dwarf candidate | 2 | Status unchanged. |
+| `6680502220800907904` | Dark-WD DR4 907904 | Gaia DR3 6680502220800907904 | white dwarf candidate | 2 | Status unchanged. |
+| `2548947538376055808` | Dark-WD DR4 055808 | Gaia DR3 2548947538376055808 | white dwarf candidate | 1 | Status unchanged. |
+| `2858635674218727552` | Dark-WD DR4 727552 | Gaia DR3 2858635674218727552 | white dwarf candidate | 1 | Status unchanged. |
+| `6480059498710590208` | WD+NS DR4 590208 | Gaia DR3 6480059498710590208 | white dwarf candidate | 1 | Status unchanged. |
+
+Objects also reported in an earlier study of this programme:
+
+- `2514890646742095872`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `2548947538376055808`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `2858635674218727552`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `2882030708973014016`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `332248057157474176`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `3893966162580541184`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `5577591658986234880`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+- `6480059498710590208`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
