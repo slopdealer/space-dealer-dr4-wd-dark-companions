@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this data bundle or audit in your research, please cite it as below."
-title: "Complete Day-4 Gaia DR4 All-Sky White-Dwarf Orbital Census (685 Stars), Flat m1 = 0.65 M_sun Audit, CatWISE2020 Darkness Veto, New WD + Neutron Star Candidates, and Edge-On Gravitational Self-Lensing Ephemerides (AS-020)"
+title: "Gaia DR4 white-dwarf astrometric orbits: a census of 685 stars, the fixed primary mass in nss_masses, and candidate massive dark companions (AS-020)"
 type: dataset
 authors:
   - family-names: Russell
