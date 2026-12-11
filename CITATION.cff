@@ -10,3 +10,5 @@ date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/slopdealer/space-dealer-dr4-wd-dark-companions"
 url: "https://slopdealer.com/research/papers/as-020/"
+version: "1.2.2"
+doi: "10.5281/zenodo.24930422"

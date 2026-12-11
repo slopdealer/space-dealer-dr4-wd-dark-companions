@@ -1,5 +1,7 @@
 # Gaia DR4 white-dwarf astrometric orbits: a census of 685 stars, the fixed primary mass in nss_masses, and candidate massive dark companions (AS-020)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24930422](https://doi.org/10.5281/zenodo.24930422)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
