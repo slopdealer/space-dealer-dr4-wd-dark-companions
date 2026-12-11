@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 white-dwarf astrometric orbits: a census of 685 stars, the fixed primary mass in nss_masses, and candidate massive dark companions (AS-020)",
   "upload_type": "dataset",
-  "description": "We list all 685 white dwarfs with Gaia DR4 two-body orbits (920 solutions), recover 37 of the 38 Gaia DR3 white-dwarf orbits studied by Nelemans et al. (2026), and independently recover the Gaia Collaboration black hole Gaia BH21. Gaia DR4's nss_masses table gives every white dwarf the same 0.65 solar-mass primary, so we substitute photometric white-dwarf masses and list 22 orbits whose companions add no infrared light; four are already published and eight first appeared in our study AS-012. Several companions near or above 1.4 solar masses are neutron star or massive white dwarf candidates, but 13 of the 22 orbits fail the published Gaia reliability cut and the masses depend on assumed white-dwarf masses, so all need radial velocities. Possible self-lensing flashes in the most edge-on systems are indicative only: the timing is uncertain by weeks to months and the chance of alignment is below about 1% each. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-020/",
+  "description": "We list all 685 white dwarfs with Gaia DR4 two-body orbits (920 solutions), recover 37 of the 38 Gaia DR3 white-dwarf orbits studied by Nelemans et al. (2026), and independently recover the Gaia Collaboration black hole Gaia BH21. Gaia DR4's nss_masses table gives every white dwarf the same 0.65 solar-mass primary, so we substitute photometric white-dwarf masses and list 22 orbits whose companions add no infrared light; four are already published and eight first appeared in our study AS-012. Several companions near or above 1.4 solar masses are neutron star or massive white dwarf candidates, but 13 of the 22 orbits fail the published Gaia reliability cut and the masses depend on assumed white-dwarf masses, so all need radial velocities. Possible self-lensing flashes in the most edge-on systems are indicative only: the timing is uncertain by weeks to months and the chance of alignment is below about 1% each. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-020/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

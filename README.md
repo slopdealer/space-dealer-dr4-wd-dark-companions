@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; notes are added for 14 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Summary of Verified Findings
 
 This open-data reproducibility bundle contains the complete zero-truncation Gaia DR4 all-sky census of **685 unique white dwarfs (920 orbital solutions)** in `gaiadr4.nss_two_body_orbit` (an **18.0x** expansion over the 38 Gaia DR3 white-dwarf orbits analyzed by Nelemans et al. on November 27, 2026, `arXiv:2611.36976`), audited against `gaiadr4.nss_masses`, Montreal/Bedard et al. (2020) photometric DA cooling-track masses `M1_WD(M_G, BP-RP)`, ESA `10"` crowding, IRSA `CatWISE2020` mid-IR photometry (`W1` down to `18.7 mag`), 10,000-draw Monte Carlo mass propagation, and exact gravitational self-lensing geometry anchored to Gaia DR4's official `t_0 = J2017.5` (`BJD_TCB = 2457936.875`) reference epoch (Arenou et al. 2026, `arXiv:2612.04623`).
@@ -92,6 +94,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `5577591658986234880` | Dark-WD DR4 234880 | Unchanged: Gold Discovery | A white dwarf candidate (Gentile Fusillo et al. 2021); the orbit fails the published Gaia reliability cut and was first reported in AS-012. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 10.1 against 32.5 needed), so it is a lower-confidence orbit. |
 | `6480059498710590208` | WD+NS DR4 590208 | Unchanged: Gold Discovery | The star is a known white dwarf candidate (Gentile Fusillo et al. 2021); the orbit fails the published Gaia reliability cut and was first reported in AS-012. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.8 against 12.0 needed), so it is a lower-confidence orbit. |
 | `6680502220800907904` | Dark-WD DR4 907904 | Unchanged: Gold Discovery | The star is a known white dwarf candidate (Gentile Fusillo et al. 2021); its orbit narrowly fails the published Gaia reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 15.1 against 15.2 needed), so it is a lower-confidence orbit. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `3985781052856829440` | WD+NS DR4 829440 (Promoted) | **Known Object (Independent Recovery)** (was Gold Discovery) | The same white dwarf, 719 day orbit and dark-remnant reading were reported by Myung (2026, Zenodo doi:10.5281/zenodo.24807017, 4 December 2026), before this study was released. Rehwaldt (2026, Zenodo doi:10.5281/zenodo.24958648) later refitted the orbit independently. |
 
 ## Acknowledgements
 
