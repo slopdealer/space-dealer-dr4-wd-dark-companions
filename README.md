@@ -4,7 +4,7 @@ Zenodo DOI (latest version): [10.5281/zenodo.24930422](https://doi.org/10.5281/z
 
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
-**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Author:** Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)  
 **Date:** 2026-12-07  
 **Paper:** https://slopdealer.com/research/papers/as-020/  
 **Programme:** https://slopdealer.com/research/programs/astronomy/

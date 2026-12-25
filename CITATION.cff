@@ -3,8 +3,7 @@ message: "If you use this data bundle or audit in your research, please cite it 
 title: "Gaia DR4 white-dwarf astrometric orbits: a census of 685 stars, the fixed primary mass in nss_masses, and candidate massive dark companions (AS-020)"
 type: dataset
 authors:
-  - family-names: Russell
-    given-names: Sean
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
 date-released: "2026-12-11"
 license: MIT
